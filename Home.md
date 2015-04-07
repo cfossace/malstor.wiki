@@ -6,3 +6,4 @@ MalStor is a malware data repository that will allow for the extraction and stor
 
 # Team Members
 * Jason Loveland (@jloveland)
+* Christine Fossaceca (@cfossace)
