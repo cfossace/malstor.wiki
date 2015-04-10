@@ -4,6 +4,8 @@
 
 `Reports and Deadlines`
 
-Schedule as of April 10 2015
+**Schedule as of April 10 2015**
+
+
 
 `Friday April 17th, 12:30-2:00`
