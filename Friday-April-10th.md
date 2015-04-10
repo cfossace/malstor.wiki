@@ -1,5 +1,5 @@
 `Friday April 10th, 12:30-2:00`   
-*Make a calendar of things due/a list of deliverable    
+*Make a calendar of things due/a list of deliverables    
 *Github- We think we need a Tutorial     
 *I couldn't tell if it was only for Linux? That is what it seemed.    
 
