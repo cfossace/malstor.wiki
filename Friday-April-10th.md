@@ -1,7 +1,7 @@
-`Friday April 10th, 12:30-2:00`
-\n*Make a calendar of things due/a list of deliverable 
-\n*Github- We think we need a Tutorial 
-\n*I couldn't tell if it was only for Linux? That is what it seemed. 
+`Friday April 10th, 12:30-2:00`   
+*Make a calendar of things due/a list of deliverable    
+*Github- We think we need a Tutorial     
+*I couldn't tell if it was only for Linux? That is what it seemed.    
 
 
 `Reports and Deadlines`
